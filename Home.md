@@ -14,7 +14,7 @@ Bienvenue sur le wiki de l'application Cozy Portfolio. Cette application a été
 
 [[Améliorations du projet/application|ProjectImprovementsFR]]
 
-## Cozy Portfolio app documentation (English version) (..still in progress)
+## Cozy Portfolio app documentation (English version) (...still in progress..)
 [[Context|ContextEN]]
 
 [[Presentation, features and user manual|PresentationEN]]
@@ -25,7 +25,7 @@ Bienvenue sur le wiki de l'application Cozy Portfolio. Cette application a été
 
 [[Project/application improvements|ProjectImprovementsEN]]
 
-## Projet étudiant (en cours)
+## Projet étudiant (...en cours...)
 [[Introduction|ProjectIntro]]
 
 [[Etude et contraintes|ProjectStudy]]
