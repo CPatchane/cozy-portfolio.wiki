@@ -1,4 +1,4 @@
-__[[Accueil/Home|Home]]__
+[[Accueil / Home|Home]]
 
 __Documentation (FR)__
 
