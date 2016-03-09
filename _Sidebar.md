@@ -1,4 +1,5 @@
 Documentation (FR)
+
 [[Contexte|ContextFR]]
 
 [[Présentation, fonctionnalités et mode d'emploi|PresentationFR]]
@@ -10,6 +11,7 @@ Documentation (FR)
 [[Améliorations possible|ImprovementsFR]]
 
 Documentation (EN)
+
 [[Context|ContextEN]]
 
 [[Presentation, features and user manual|PresentationEN]]
@@ -21,6 +23,7 @@ Documentation (EN)
 [[Potential improvements|ImprovementsEN]]
 
 Projet étudiant
+
 [[Introduction|ProjectIntro]]
 
 [[Etude et contraintes|ProjectStudy]]
