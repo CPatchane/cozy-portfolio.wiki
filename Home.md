@@ -12,7 +12,7 @@ Bienvenue sur le wiki de l'application Cozy Portfolio. Cette application a été
 
 [[Modèles de données|DataModelsFR]]
 
-[[Améliorations possible|ImprovementsFR]]
+[[Améliorations possibles|ImprovementsFR]]
 
 ## Cozy Portfolio app documentation (English version) (...still in progress...)
 [[Context|ContextEN]]
