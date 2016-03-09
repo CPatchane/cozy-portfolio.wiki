@@ -1,33 +1,33 @@
-Documentation (FR)
+__Documentation (FR)__
 
-[[Contexte|ContextFR]]
++ [[Contexte|ContextFR]]
 
-[[Présentation, fonctionnalités et mode d'emploi|PresentationFR]]
++ [[Présentation, fonctionnalités et mode d'emploi|PresentationFR]]
 
-[[Environnement de développement et déploiement|EnvironmentSettingsFR]]
++ [[Environnement de développement et déploiement|EnvironmentSettingsFR]]
 
-[[Modèles de données|DataModelsFR]]
++ [[Modèles de données|DataModelsFR]]
 
-[[Améliorations possible|ImprovementsFR]]
++ [[Améliorations possible|ImprovementsFR]]
 
-Documentation (EN)
+__Documentation (EN)__
 
-[[Context|ContextEN]]
++ [[Context|ContextEN]]
 
-[[Presentation, features and user manual|PresentationEN]]
++ [[Presentation, features and user manual|PresentationEN]]
 
-[[Development environment and deployment|EnvironmentSettingsEN]]
++ [[Development environment and deployment|EnvironmentSettingsEN]]
 
-[[Data models|DataModelsEN]]
++ [[Data models|DataModelsEN]]
 
-[[Potential improvements|ImprovementsEN]]
++ [[Potential improvements|ImprovementsEN]]
 
-Projet étudiant
+__Projet étudiant__
 
-[[Introduction|ProjectIntro]]
++ [[Introduction|ProjectIntro]]
 
-[[Etude et contraintes|ProjectStudy]]
++ [[Etude et contraintes|ProjectStudy]]
 
-[[Déroulement du projet|Project]]
++ [[Déroulement du projet|Project]]
 
-[[Conclusion|ProjectConclusion]]
++ [[Conclusion|ProjectConclusion]]
