@@ -1,1 +1,1 @@
-__Auteur__ : Cédric PATCHANE LACANE
+__Author__ : Cédric PATCHANE LACANE
