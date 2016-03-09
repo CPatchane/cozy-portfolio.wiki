@@ -2,8 +2,8 @@
 
 Bienvenue sur le wiki de l'application Cozy Portfolio. Cette application a été développé dans le cadre de mon projet de semestre durant ma troisième de formation ingénieur à TELECOM Bretagne à Brest, sous l'encadrement de Jean-Marie GILLIOT. Une seconde partie de ce wiki sera donc consacrée à la description de ce projet étudiant.
 
-# Plan du wiki
-## Documentation application Cozy Portfolio (Version française)
+## Plan du wiki
+### Documentation application Cozy Portfolio (Version française)
 [[Contexte|ContextFR]]
 
 [[Présentation, fonctionnalités et mode d'emploi|PresentationFR]]
@@ -14,7 +14,7 @@ Bienvenue sur le wiki de l'application Cozy Portfolio. Cette application a été
 
 [[Améliorations possibles|ImprovementsFR]]
 
-## Cozy Portfolio app documentation (English version) (...still in progress...)
+### Cozy Portfolio app documentation (English version) (...still in progress...)
 [[Context|ContextEN]]
 
 [[Presentation, features and user manual|PresentationEN]]
@@ -25,7 +25,7 @@ Bienvenue sur le wiki de l'application Cozy Portfolio. Cette application a été
 
 [[Potential improvements|ImprovementsEN]]
 
-## Projet étudiant (...en cours...)
+### Projet étudiant (...en cours...)
 [[Introduction|ProjectIntro]]
 
 [[Etude et contraintes|ProjectStudy]]
