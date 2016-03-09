@@ -21,7 +21,7 @@ Pour récupérer vos documents de votre compte DoYouBuzz :
   * De retour dans votre Cozy, dans la vue "Mon profil", synchronisez vos informations de DoYouBuzz. Vous récupèrerez quelques informations dont maintenant (en bas de page) un ou plusieurs blocs représentations votre ou vos CV de DoYouBuzz. Il vous faut choisir un puis valider.
   * Enfin, dans la vue "Mes choix", vous pouvez synchroniser vos documents via le bouton "Synchroniser mes documents DoYouBuzz" et vous devriez voir apparaitre vos différents documents une fois la synchronisation terminée.
 
-### Ajouter vos badges de votre compte OpenBadges
+### Ajouter des badges d'un compte OpenBadges
 Pour ajouter vos badges OpenBadges à votre portfolio, il suffit de suivre les étapes suivantes :
   * La première chose à faire est de se connecter à compte OpenBadges et d'y créer une collection de badges publique (la case "public" doit être cochée)
   * Puis, dans l'application cozy-portfolio, dans la vue "Paramètres", il vous faut entrer l'adresse e-mail associé à votre compte OpenBadges puis de valider (bouton "Valider les changements")
