@@ -12,7 +12,7 @@ Bienvenue sur le wiki de l'application Cozy Portfolio. Cette application a été
 
 [[Modèles de données|DataModelsFR]]
 
-[[Améliorations du projet/application|ProjectImprovementsFR]]
+[[Améliorations possible|ImprovementsFR]]
 
 ## Cozy Portfolio app documentation (English version) (...still in progress...)
 [[Context|ContextEN]]
@@ -23,7 +23,7 @@ Bienvenue sur le wiki de l'application Cozy Portfolio. Cette application a été
 
 [[Data models|DataModelsEN]]
 
-[[Project/application improvements|ProjectImprovementsEN]]
+[[Potential improvements|ImprovementsEN]]
 
 ## Projet étudiant (...en cours...)
 [[Introduction|ProjectIntro]]
@@ -33,5 +33,3 @@ Bienvenue sur le wiki de l'application Cozy Portfolio. Cette application a été
 [[Déroulement du projet|Project]]
 
 [[Conclusion|ProjectConclusion]]
-
-__Auteur :__ Cédric PATCHANE LACANE
